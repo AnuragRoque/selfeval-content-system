@@ -1,0 +1,2 @@
+- [GenAI take-home: content system](genai-takehome-content-system.md) — the repo is an interview submission judged on its quality gate, not its lesson.
+- [Local LLM environment](local-llm-environment.md) — Ollama needs a manual start, global pip is blocked, and the .env is another project's.
